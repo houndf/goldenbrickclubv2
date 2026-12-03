@@ -1,6 +1,6 @@
 {
- "version": 7,
- "updatedAt": "2026-12-01T08:45:00-05:00",
+ "version": 8,
+ "updatedAt": "2026-12-03T09:00:00-05:00",
  "atlanta": {
   "season": 2027,
   "matches": [
@@ -611,7 +611,7 @@
        "seedA": 3,
        "seedB": 6,
        "firstKickoff": "2026-11-21T14:00:00-05:00",
-       "winner": null,
+       "winner": "a",
        "totalGoals": null
       },
       {
@@ -655,7 +655,7 @@
        "seedA": 3,
        "seedB": 6,
        "firstKickoff": "2026-11-23T20:00:00-05:00",
-       "winner": null,
+       "winner": "a",
        "totalGoals": null
       },
       {
@@ -666,7 +666,7 @@
        "seedA": 4,
        "seedB": 5,
        "firstKickoff": "2026-11-24T22:00:00-05:00",
-       "winner": null,
+       "winner": "a",
        "totalGoals": null
       }
      ]
@@ -683,6 +683,39 @@
        "seedA": 5,
        "seedB": 9,
        "firstKickoff": "2026-12-06T12:00:00-05:00",
+       "winner": null,
+       "totalGoals": null
+      },
+      {
+       "key": "CS-E-2v7-3v6",
+       "label": "EAST",
+       "teamA": "NE",
+       "teamB": "CLB",
+       "seedA": 3,
+       "seedB": 7,
+       "firstKickoff": "2026-12-05T19:30:00-05:00",
+       "winner": null,
+       "totalGoals": null
+      },
+      {
+       "key": "CS-W-1v8-4v5",
+       "label": "WEST",
+       "teamA": "VAN",
+       "teamB": "SJ",
+       "seedA": 1,
+       "seedB": 4,
+       "firstKickoff": "2026-12-06T18:30:00-05:00",
+       "winner": null,
+       "totalGoals": null
+      },
+      {
+       "key": "CS-W-2v7-3v6",
+       "label": "WEST",
+       "teamA": "DAL",
+       "teamB": "STL",
+       "seedA": 2,
+       "seedB": 3,
+       "firstKickoff": "2026-12-06T15:30:00-05:00",
        "winner": null,
        "totalGoals": null
       }
