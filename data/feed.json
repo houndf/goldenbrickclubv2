@@ -1,6 +1,6 @@
 {
- "version": 8,
- "updatedAt": "2026-12-03T09:00:00-05:00",
+ "version": 9,
+ "updatedAt": "2026-12-06T08:35:00-05:00",
  "atlanta": {
   "season": 2027,
   "matches": [
@@ -694,7 +694,7 @@
        "seedA": 3,
        "seedB": 7,
        "firstKickoff": "2026-12-05T19:30:00-05:00",
-       "winner": null,
+       "winner": "a",
        "totalGoals": null
       },
       {
