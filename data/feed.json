@@ -1,6 +1,6 @@
 {
- "version": 9,
- "updatedAt": "2026-12-06T08:35:00-05:00",
+ "version": 10,
+ "updatedAt": "2026-12-07T08:33:00-05:00",
  "atlanta": {
   "season": 2027,
   "matches": [
@@ -683,7 +683,7 @@
        "seedA": 5,
        "seedB": 9,
        "firstKickoff": "2026-12-06T12:00:00-05:00",
-       "winner": null,
+       "winner": "a",
        "totalGoals": null
       },
       {
@@ -705,7 +705,7 @@
        "seedA": 1,
        "seedB": 4,
        "firstKickoff": "2026-12-06T18:30:00-05:00",
-       "winner": null,
+       "winner": "a",
        "totalGoals": null
       },
       {
@@ -716,7 +716,7 @@
        "seedA": 2,
        "seedB": 3,
        "firstKickoff": "2026-12-06T15:30:00-05:00",
-       "winner": null,
+       "winner": "b",
        "totalGoals": null
       }
      ]
@@ -724,7 +724,30 @@
     {
      "number": 4,
      "name": "Conference Finals",
-     "ties": []
+     "ties": [
+      {
+       "key": "CF-E",
+       "label": "EAST",
+       "teamA": "NE",
+       "teamB": "CLT",
+       "seedA": 3,
+       "seedB": 5,
+       "firstKickoff": "2026-12-12T18:30:00-05:00",
+       "winner": null,
+       "totalGoals": null
+      },
+      {
+       "key": "CF-W",
+       "label": "WEST",
+       "teamA": "VAN",
+       "teamB": "STL",
+       "seedA": 1,
+       "seedB": 3,
+       "firstKickoff": "2026-12-12T21:00:00-05:00",
+       "winner": null,
+       "totalGoals": null
+      }
+     ]
     },
     {
      "number": 5,
