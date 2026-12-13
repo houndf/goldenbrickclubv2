@@ -1,6 +1,6 @@
 {
- "version": 10,
- "updatedAt": "2026-12-07T08:33:00-05:00",
+ "version": 11,
+ "updatedAt": "2026-12-13T08:50:00-05:00",
  "atlanta": {
   "season": 2027,
   "matches": [
@@ -733,7 +733,7 @@
        "seedA": 3,
        "seedB": 5,
        "firstKickoff": "2026-12-12T18:30:00-05:00",
-       "winner": null,
+       "winner": "a",
        "totalGoals": null
       },
       {
@@ -744,7 +744,7 @@
        "seedA": 1,
        "seedB": 3,
        "firstKickoff": "2026-12-12T21:00:00-05:00",
-       "winner": null,
+       "winner": "a",
        "totalGoals": null
       }
      ]
@@ -752,7 +752,19 @@
     {
      "number": 5,
      "name": "MLS Cup",
-     "ties": []
+     "ties": [
+      {
+       "key": "FINAL",
+       "label": null,
+       "teamA": "VAN",
+       "teamB": "NE",
+       "seedA": 1,
+       "seedB": 3,
+       "firstKickoff": "2026-12-18T21:00:00-05:00",
+       "winner": null,
+       "totalGoals": null
+      }
+     ]
     }
    ]
   }
